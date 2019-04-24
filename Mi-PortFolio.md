@@ -1,4 +1,7 @@
 # PEREDAFP
 ## Reflexiones sobre SELFIE para curso INTEF
-Primera página
+Aquí iré introduciendo las diferentes prácticas solicitadas en el curso
+Un saludo
+Puedes visitar mi página web en [https://peredafp.wordpress.com/](PEREDAFP)
+
 
